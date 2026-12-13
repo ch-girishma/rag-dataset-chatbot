@@ -1,5 +1,5 @@
 
-    def search(self, question, top_k=3):
+def search(self, question, top_k=3):
 
         # Check whether the database contains documents
         total_documents = self.collection.count()
